@@ -6,14 +6,6 @@ A data mining project examining how daily work habits and behavioral factors inf
 
 **[View the full analysis notebook →](developer_performance_analysis.ipynb)**
 
-## Team
-
-| Name | Role |
-|---|---|
-| Crystal Jhoy Lamboson | Team leader |
-| Fritz Anthony Teoxon | Data analyst |
-| Michaela Jane Benaro | Layout artist |
-
 ## Objective
 
 To examine how coding hours, sleep duration, caffeine intake, and AI usage collectively influence developer performance and task success.
